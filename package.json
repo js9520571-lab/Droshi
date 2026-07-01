@@ -1,0 +1,30 @@
+{
+  "name": "droshi",
+  "version": "0.1.0",
+  "description": "Drop shipping e-commerce platform",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "migrate": "cd backend && npm run migrate",
+    "seed": "cd backend && npm run seed",
+    "test": "cd backend && npm test",
+    "lint": "cd backend && npm run lint",
+    "frontend:dev": "cd frontend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "dropshipping",
+    "ecommerce",
+    "marketplace"
+  ],
+  "author": "js9520571-lab",
+  "license": "MIT",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
